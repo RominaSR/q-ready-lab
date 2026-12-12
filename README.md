@@ -9,7 +9,7 @@ Q-Ready Lab relie deux mondes qui se parlent peu : la sécurité du cycle de dé
 | Étape | Outil | Résultat |
 |---|---|---|
 | Découvrir | `scanner/qready_scan.py` | CBOM CycloneDX 1.6 : groupes TLS 1.3 acceptés, échanges de clés SSH, certificats, crypto dans le code |
-| Évaluer | `index.html`, audit guidé | 21 contrôles en 6 domaines, chacun relié à sa source (ANSSI, NIST, NSA, UE, IETF, GSMA, CRA) |
+| Évaluer | `index.html`, audit guidé | 21 contrôles en 6 domaines, chacun relié à sa source (ANSSI, BSI, NIST, NSA, UE, ETSI, ISO, IETF, GSMA, CRA) |
 | Prioriser | Calcul de Mosca | Retard ou marge, selon la durée de secret (X), la durée de migration (Y) et une hypothèse de rupture (Z) |
 | Planifier | Feuille de route | Actions classées par échéance : 2026-2027, fin 2030, 2035 |
 | Expliquer | « Comprendre » | Shor et Grover, HNDL, ML-KEM / ML-DSA / SLH-DSA / LMS, hybridation, crypto-agilité, coût en octets |
@@ -47,6 +47,10 @@ Prérequis : Python 3.9+, OpenSSL 3.5+ (pour sonder ML-KEM), OpenSSH 9.9+ (pour 
 2. Veille automatisée (n8n) : NIST, ANSSI, IETF, IACR → changelog du référentiel.
 3. Banc de mesure : TLS et IKEv2 classiques ou hybrides sur matériel contraint (latence, fragmentation).
 4. Sonde IKEv2 et export du rapport en PDF.
+
+## Licence
+
+[Apache 2.0](LICENSE). Choisie plutôt que MIT pour sa licence de brevets explicite, qui compte dans un domaine où des brevets ont pesé sur la normalisation post-quantique ; c'est aussi la licence d'OpenSSL 3.
 
 ---
 Prototype R&D de Romina Romay. Outil pédagogique d'auto-évaluation, pas un audit certifié.

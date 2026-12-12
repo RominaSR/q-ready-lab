@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Romina Romay
 """Q-Ready Lab scanner: inventaire cryptographique -> CBOM CycloneDX 1.6.
 
 Sondes :
