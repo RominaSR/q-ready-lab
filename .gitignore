@@ -1,0 +1,8 @@
+# Notes de préparation personnelles
+SOIREE.md
+
+# Résultats de scan (contiennent des adresses du laboratoire)
+cbom*.json
+
+__pycache__/
+*.pyc
