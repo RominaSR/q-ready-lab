@@ -2,6 +2,10 @@
 
 **Prototype R&D d'audit de préparation post-quantique**, pédagogique et ouvert.
 
+**▶ [Ouvrir la démo en ligne](https://rominasr.github.io/q-ready-lab/)**, sans installation : l'audit tourne dans le navigateur et les réponses restent sur votre poste.
+
+[![Aperçu de Q-Ready Lab : score de préparation, domaines et calcul de Mosca](docs/apercu.jpg)](https://rominasr.github.io/q-ready-lab/)
+
 Q-Ready Lab relie deux mondes qui se parlent peu : la sécurité du cycle de développement (SBOM, SAST, PSIRT) et la transition post-quantique. L'idée centrale : **le CBOM est au post-quantique ce que le SBOM est aux CVE**.
 
 ## Ce que fait le prototype
