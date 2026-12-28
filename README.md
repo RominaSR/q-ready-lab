@@ -1,3 +1,5 @@
+**Français** | [English](README.en.md)
+
 # Q-Ready Lab
 
 **Prototype R&D d'audit de préparation post-quantique**, pédagogique et ouvert.
